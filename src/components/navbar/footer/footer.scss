@@ -1,0 +1,31 @@
+@use '../../../styles/variables.scss' as *;
+
+.footer {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 30px;
+    background-color: $dark-bg;
+    border-top: 1px solid $soft-bg;
+    color: $main-color;
+    font-size: 14px;
+    
+    span {
+        &:first-child {
+            font-weight: bold;
+            color: $main-color;
+        }
+        
+        &:last-child {
+            font-size: 12px;
+            color: $soft-color;
+        }
+        
+        &:hover {
+            text-decoration: underline;
+            cursor: pointer;
+            color: $dark-color;
+        }
+    }
+}

@@ -1,3 +1,5 @@
+@use './variables.scss' as *;
+
 * {
   margin: 0;
   padding: 0;
@@ -7,4 +9,33 @@
 a {
   text-decoration: none;
   color: inherit;
+}
+.main {
+  font-family: "Arial, sans-serif";
+  background-color: $main-bg;
+  color: $main-color;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.container {
+  display: flex;
+  flex: 1;
+  background-color: $main-bg;
+}
+
+.menuContainer {
+  width: 250px;
+  padding: 20px;
+  border-right: 1px solid $soft-bg;
+  background-color: $dark-bg;
+  overflow-y: auto;
+}
+
+.contentContainer {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+  background-color: $main-bg;
 }

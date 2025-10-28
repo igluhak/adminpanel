@@ -1,0 +1,153 @@
+@use '../../styles/variables.scss' as *;
+
+.home {
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 20px;
+    
+    .mainContent {
+        grid-column: 1 / 5;
+        display: grid;
+        grid-template-columns: 2fr 1fr 1fr 1fr;
+        gap: 20px;
+    }
+
+    .leftSection {
+        grid-column: 1;
+        grid-row: 1 / 4;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .middleSection {
+        grid-column: 2 / 4;
+        grid-row: 1 / 4;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+        align-content: start;
+        
+        .statBox {
+            height: fit-content;
+        }
+        
+        .analyticsBox {
+            grid-column: span 2;
+            min-height: 300px;
+        }
+    }
+
+    .rightSection {
+        grid-column: 4;
+        grid-row: 1 / 4;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        
+        .leadsBox, .profitBox {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+    }
+
+    .statBox, .chartBox, .analyticsBox, .leadsBox, .profitBox {
+        background-color: rgba(0, 0, 0, 0.3);
+        padding: 20px;
+        border-radius: 10px;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        color: white;
+
+        h3 {
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 15px;
+            color: white;
+        }
+
+        .statHeader {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+
+            .title {
+                font-size: 12px;
+                color: $soft-color;
+                text-transform: uppercase;
+            }
+
+            .icon {
+                font-size: 24px;
+            }
+        }
+
+        .statValue {
+            font-size: 28px;
+            font-weight: 700;
+            margin-bottom: 15px;
+            color: white;
+        }
+
+        .statFooter {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 12px;
+            margin-bottom: 10px;
+            flex-wrap: wrap;
+
+            .change {
+                font-weight: 600;
+                
+                &.positive {
+                    color: #4ade80;
+                }
+                
+                &.negative {
+                    color: #ef4444;
+                }
+            }
+
+            .text {
+                color: $soft-color;
+            }
+
+            .link {
+                color: #60a5fa;
+                cursor: pointer;
+                
+                &:hover {
+                    text-decoration: underline;
+                }
+            }
+        }
+    }
+
+    .chartPlaceholder {
+        background-color: rgba(255, 255, 255, 0.05);
+        border: 1px dashed rgba(255, 255, 255, 0.2);
+        border-radius: 8px;
+        padding: 30px;
+        text-align: center;
+        color: $soft-color;
+        font-size: 14px;
+        margin-top: auto;
+        flex: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        &.small {
+            padding: 20px;
+            min-height: 80px;
+        }
+
+        &.large {
+            padding: 40px;
+            min-height: 250px;
+        }
+    }
+}
